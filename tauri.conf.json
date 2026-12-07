@@ -1,11 +1,13 @@
 {
-  "build": {
-    "devPath": "http://localhost:3000",
-    "distDir": "dist"
-  },
-  "bundle": {
-    "identifier": "com.example.screenstudio",
-    "version": "0.1.0",
-    "productName": "Screen Studio"
+  "tauri": {
+    "build": {
+      "devPath": "http://localhost:3000",
+      "distDir": "dist"
+    },
+    "bundle": {
+      "identifier": "com.example.screenstudio",
+      "version": "0.1.0",
+      "productName": "Screen Studio"
+    }
   }
 }
